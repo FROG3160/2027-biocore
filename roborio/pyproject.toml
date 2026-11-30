@@ -25,5 +25,5 @@ requires = [
 ]
 
 [tool.mypy]
-mypy_path = "roborio"
+mypy_path = "."
 explicit_package_bases = true

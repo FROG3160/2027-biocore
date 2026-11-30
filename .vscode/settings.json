@@ -13,5 +13,8 @@
   "editor.formatOnSave": true,
   "python.analysis.extraPaths": [
     "${workspaceFolder}/roborio"
+  ],
+  "mypy-type-checker.args": [
+    "--config-file=${workspaceFolder}/roborio/pyproject.toml"
   ]
 }

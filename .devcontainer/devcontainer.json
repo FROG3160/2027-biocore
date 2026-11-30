@@ -4,7 +4,13 @@
   
   "features": {
     // Provides a virtual desktop (noVNC) in the browser to view the RobotPy Simulation GUI
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "noPassword"
+    }
+  },
+
+  "containerEnv": {
+    "VNC_RESOLUTION": "1280x720x24"
   },
 
   "customizations": {
@@ -13,7 +19,6 @@
         "ms-python.python",
         "ms-python.vscode-pylance",
         "ms-python.debugpy",
-        "ms-python.black-formatter",
         "charliermarsh.ruff",
         "ms-python.mypy-type-checker",
         "donjayamanne.python-environment-manager",
@@ -23,8 +28,7 @@
         "eamodio.gitlens",
         "GitHub.vscode-pull-request-github",
         "GitHub.remotehub",
-        "ms-vsliveshare.vsliveshare",
-        "wpilib.wpilib-vscode"
+        "ms-vsliveshare.vsliveshare"
       ],
       "settings": {
         "python.defaultInterpreterPath": "/usr/local/bin/python",
@@ -45,7 +49,7 @@
   "portsAttributes": {
     "6080": {
       "label": "Robot Simulator Desktop (noVNC)",
-      "onAutoForward": "openBrowser"
+      "onAutoForward": "notify"
     }
   }
 }
