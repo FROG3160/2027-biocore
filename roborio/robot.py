@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 #
 # Copyright (c) FIRST and other WPILib contributors.
 # Open Source Software; you can modify and/or share it under the terms of
@@ -7,8 +6,8 @@
 
 import commands2
 import wpilib
-from wpilib import DriverStation
 from robotcontainer import RobotContainer
+from wpilib import DriverStation
 
 
 class FROGBot(commands2.TimedCommandRobot):
@@ -24,7 +23,6 @@ class FROGBot(commands2.TimedCommandRobot):
 
     def robotPeriodic(self) -> None:
         """Runs periodic tasks across all modes"""
-        pass
 
     def disabledInit(self) -> None:
         pass
@@ -52,7 +50,3 @@ class FROGBot(commands2.TimedCommandRobot):
 
     def testPeriodic(self) -> None:
         pass
-
-
-if __name__ == "__main__":
-    wpilib.run(FROGBot)

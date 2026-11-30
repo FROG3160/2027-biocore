@@ -17,12 +17,25 @@
     {
       "label": "RobotPy Sim",
       "type": "shell",
-      "command": "python robot.py sim",
+      "command": "python -m robotpy sim",
       "options": {
         "cwd": "${workspaceFolder}/roborio",
         "statusbar": {
           "color": "#0F0",
           "label": "$(play) Run Simulator"
+        }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "RobotPy Test",
+      "type": "shell",
+      "command": "python -m robotpy test",
+      "options": {
+        "cwd": "${workspaceFolder}/roborio",
+        "statusbar": {
+          "color": "#0FF",
+          "label": "$(beaker) Run Tests"
         }
       },
       "problemMatcher": []

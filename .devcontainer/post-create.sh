@@ -14,16 +14,16 @@ sudo apt-get install -y --no-install-recommends \
     git
 
 echo "=== [2/3] Upgrading Python package tooling ==="
-python -m pip install --upgrade pip setuptools wheel
+python -m pip install --no-cache-dir --upgrade pip setuptools wheel ruff
 
 echo "=== [3/3] Installing RobotPy and project dependencies ==="
 if [ -d "roborio" ]; then
     cd roborio
-    pip install "robotpy[all,sim]"
-    python -m robotpy sync || true
+    pip install --no-cache-dir "robotpy==2026.2.2"
+    python -m robotpy sync
     cd ..
 else
-    pip install "robotpy[all,sim]"
+    pip install --no-cache-dir "robotpy==2026.2.2"
 fi
 
 echo "=== Codespace environment ready for RobotPy & Simulation! ==="

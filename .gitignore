@@ -60,3 +60,16 @@ Thumbs.db
 
 # WPILib / RobotPy cache
 .wpilib/
+
+# Simulation & robot logs
+logs/
+*.wpilog
+*.hoot
+simgui.json
+simgui-window.json
+simgui-ds.json
+networktables.json
+
+# Linter / type-checker caches
+.mypy_cache/
+.ruff_cache/

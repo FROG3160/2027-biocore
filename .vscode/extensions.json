@@ -1,6 +1,5 @@
 {
   "recommendations": [
-    "ms-python.black-formatter",
     "GitHub.vscode-pull-request-github",
     "GitHub.remotehub",
     "ms-vsliveshare.vsliveshare",
@@ -12,8 +11,7 @@
     "ms-python.mypy-type-checker",
     "usernamehw.errorlens",
     "tamasfe.even-better-toml",
-    "eamodio.gitlens",
-    "wpilib.wpilib-vscode"
+    "eamodio.gitlens"
   ],
   "unwantedRecommendations": []
 }

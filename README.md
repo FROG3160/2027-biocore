@@ -6,18 +6,23 @@ This repository contains the RobotPy-based robot code for Team 3160 (FROG Roboti
 
 ## 🚀 Quick Start with GitHub Codespaces
 
-You can develop, test, and run robot simulation directly in your browser with zero local installation:
+You can develop, test, and run robot simulation directly in your browser (including on a Chromebook) with zero local installation:
 
 1. Click **Code** → **Codespaces** → **Create codespace on main**.
 2. When the Codespace starts up, all extensions, Python 3.12, RobotPy, and system OpenGL libraries are configured automatically.
-3. Open the forwarded **Robot Simulator Desktop (Port 6080)** to view the WPILib Simulation GUI in your browser.
-4. Run simulation:
+3. Open the forwarded **Robot Simulator Desktop (Port 6080)** to view the WPILib Simulation GUI in your browser (no password required).
+4. Run unit tests:
    ```bash
    cd roborio
-   python robot.py sim
+   python -m robotpy test
+   ```
+5. Run simulation:
+   ```bash
+   cd roborio
+   python -m robotpy sim
    ```
 
-For detailed instructions, simulation tips, and local setup, see [DEVELOPER.md](DEVELOPER.md).
+For detailed instructions, Chromebook keyboard controls, simulation tips, and local setup, see [DEVELOPER.md](DEVELOPER.md).
 
 ---
 
@@ -39,6 +44,8 @@ For detailed instructions, simulation tips, and local setup, see [DEVELOPER.md](
 ├── .devcontainer/             # GitHub Codespaces & Dev Container configuration
 │   ├── devcontainer.json      # Devcontainer settings, extensions, and port forwarding
 │   └── post-create.sh         # Automated environment installation script
+├── .github/workflows/         # Automated CI checks (Ruff lint + RobotPy tests)
+│   └── ci.yml
 ├── .vscode/                   # Recommended VS Code settings, tasks, and launch configs
 │   ├── extensions.json
 │   ├── launch.json
@@ -46,8 +53,12 @@ For detailed instructions, simulation tips, and local setup, see [DEVELOPER.md](
 │   └── tasks.json
 ├── roborio/                   # Main robot code directory
 │   ├── commands/              # Commands and command sequences
+│   │   └── run_example_motor.py
 │   ├── subsystems/            # Robot subsystems (Chassis, Manipulators, etc.)
+│   │   └── example_motor.py
 │   ├── tests/                 # Unit tests & physics verification
+│   │   ├── pyfrc_test.py
+│   │   └── test_example_motor.py
 │   ├── constants.py           # CAN IDs, controller ports, robot dimensions
 │   ├── physics.py             # RobotPy physics engine simulation hooks
 │   ├── pyproject.toml         # RobotPy dependencies and version pinning
